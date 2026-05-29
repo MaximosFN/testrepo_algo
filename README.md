@@ -1,2 +1,3 @@
-# testrepo_algo
-Shooter Game with PyGame
+### Shooter Game with Python
+- Uses Pygame Python Library
+- Uses Basic Programming Fundementals
